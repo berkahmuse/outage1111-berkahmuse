@@ -1,7 +1,8 @@
 # Fixing the Hinge, Not the House
 
-[![berkahmuse/outage1111-berkahmuse](https://img.shields.io/badge/GitHub-berkahmuse%2Foutage1111--berkahmuse-blue)](https://github.com/berkahmuse/outage1111-berkahmuse)
-[![make.fun](https://img.shields.io/badge/make.fun-The%203%20A.M.%20Outage%20Status%20Page-orange)](https://make.fun/competitions/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c.svg)](https://make.fun/competitions/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+[![rank](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/berkahmuse/outage1111-berkahmuse/rank.svg)](https://make.fun/competitions/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
+[![reward](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/berkahmuse/outage1111-berkahmuse/reward.svg)](https://make.fun/competitions/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
 
 Entry for **The 3 A.M. Outage Status Page: One Calm Line** on make.fun —
 one calm, funny, sharp status line of at most 140 characters, judged head to head.
